@@ -23,3 +23,7 @@ git fetch
 git log --all 
 git diff cur_branch origin/new_branch
 git merge origin/new_branch
+git switch new_branch
+git rebase main
+git merge new_branch
+
